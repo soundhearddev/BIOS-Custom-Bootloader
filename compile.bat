@@ -1,4 +1,5 @@
 REM ganz simpler auto compiler
+REM FÜR WINDOWS
 
 @echo off
 setlocal

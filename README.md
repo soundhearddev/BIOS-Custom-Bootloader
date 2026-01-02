@@ -1,6 +1,6 @@
 Nutzung:
 
-Dieses Programm aus gedacht für die nutzung in einer virtuellen Machine, aber es ist möglich das programm auf richtiger Hardware auszuführen.
+Dieses Programm ist gedacht für die nutzung in einer virtuellen Machine, aber es ist möglich das programm auf richtiger Hardware auszuführen.
 
 # INSTALLATION AUF VIRTUELLER MASCHINE
 ## Win: <br>
