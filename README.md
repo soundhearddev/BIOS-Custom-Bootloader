@@ -4,7 +4,8 @@ Dieses Programm ist gedacht für die nutzung in einer virtuellen Machine, aber e
 
 # INSTALLATION AUF VIRTUELLER MASCHINE
 ## Win: <br>
-Funktioniert in: Virtualbox, HyperV, Vmware, etc.
+Funktioniert in: Virtualbox, HyperV, Vmware, etc. <br>
+Nach ein paar tests bin ich zu diesen specs gekommen. Zu bemerken ist, dass das Programm warscheinlich sogar mit weniger laufen kann. das ist aber das niedrigste was Virtualbox hingibt.
 
 Hardware Specs: 
 
